@@ -1,31 +1,32 @@
-# Git Test – Aglae
+# Git Practice
 
-This is my first project using Git and GitHub.  
-Here I am learning how to create commits, set up SSH authentication, push changes, and manage repositories professionally.
+My first project using Git and GitHub, created to learn the core version control workflow.
 
-Project Overview
-This repository was created to practice:
-• Initializing a Git repository  
-• Adding and committing files  
-• Connecting to GitHub using SSH  
-• Pushing code to a remote repository  
+## What this project covers
 
-Files in this Project
-• `index.html` – Basic HTML example used for Git tests  
-• `README.md` – Project documentation  
+- Initializing a Git repository
+- Staging and committing files
+- Working with branches
+- Connecting to GitHub with SSH keys
+- Pushing changes to a remote repository
 
-What I Learned
-• How to create a Git repository locally  
-• How to stage files with `git add`  
-• How to commit changes with `git commit`  
-• How to connect to GitHub using SSH  
-• How to push updates using `git push`  
+## Files
 
-Technologies Used
-• Git  
-• GitHub  
-• Terminal (macOS)  
-• SSH Keys  
+| File | Description |
+|------|-------------|
+| `index.html` | Basic HTML page used for Git tests |
+| `README.md` | Project documentation |
 
+## Key commands I practised
 
+```bash
+git init
+git add .
+git commit -m "message"
+git branch
+git push
+```
 
+## Technologies
+
+Git, GitHub, HTML, Terminal (macOS), SSH
